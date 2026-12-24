@@ -1,0 +1,209 @@
+______________________________________________________________________
+py Reversi.py --displayAllActions 7
+______________________________________________________________________
+
+Player 1 - x, Player 2 - o
+Chosen initial move (with 7 discs):
+State 3, Last Action: Player 1 (x) moved, Action (3, 5)
+- - - - - - - - 
+- - - - - - - - 
+- - - - x o - - 
+- - - x x x - - 
+- - - o x - - - 
+- - - - - - - - 
+- - - - - - - - 
+- - - - - - - - 
+now displaying all possible moves for state 3 (Player Players.P2's turn): 
+
+State 4, Last Action: Player 2 (o) moved, Action (2, 3)
+- - - - - - - - 
+- - - - - - - - 
+- - - o o o - - 
+- - - o x x - - 
+- - - o x - - - 
+- - - - - - - - 
+- - - - - - - - 
+- - - - - - - - 
+Result - Player 1: 3, Player 2: 5, Total: 8
+
+State 4, Last Action: Player 2 (o) moved, Action (4, 5)
+- - - - - - - - 
+- - - - - - - - 
+- - - - x o - - 
+- - - x x o - - 
+- - - o o o - - 
+- - - - - - - - 
+- - - - - - - - 
+- - - - - - - - 
+Result - Player 1: 3, Player 2: 5, Total: 8
+
+
+______________________________________________________________________
+py Reversi.py --methodical 5
+______________________________________________________________________
+
+game started
+State 0
+- - - - - - - - 
+- - - - - - - - 
+- - - - - - - - 
+- - - x o - - - 
+- - - o x - - - 
+- - - - - - - - 
+- - - - - - - - 
+- - - - - - - - 
+State 1, Last Action: Player 1 (x) moved, Action (2, 4)
+- - - - - - - - 
+- - - - - - - - 
+- - - - x - - - 
+- - - x x - - - 
+- - - o x - - - 
+- - - - - - - - 
+- - - - - - - - 
+- - - - - - - - 
+State 2, Last Action: Player 2 (o) moved, Action (2, 5)
+- - - - - - - - 
+- - - - - - - - 
+- - - - x o - - 
+- - - x o - - - 
+- - - o x - - - 
+- - - - - - - - 
+- - - - - - - - 
+- - - - - - - - 
+State 3, Last Action: Player 1 (x) moved, Action (3, 5)
+- - - - - - - - 
+- - - - - - - - 
+- - - - x o - - 
+- - - x x x - - 
+- - - o x - - - 
+- - - - - - - - 
+- - - - - - - - 
+- - - - - - - - 
+State 4, Last Action: Player 2 (o) moved, Action (2, 3)
+- - - - - - - - 
+- - - - - - - - 
+- - - o o o - - 
+- - - o x x - - 
+- - - o x - - - 
+- - - - - - - - 
+- - - - - - - - 
+- - - - - - - - 
+State 5, Last Action: Player 1 (x) moved, Action (1, 3)
+- - - - - - - - 
+- - - x - - - - 
+- - - o x o - - 
+- - - o x x - - 
+- - - o x - - - 
+- - - - - - - - 
+- - - - - - - - 
+- - - - - - - - 
+
+.
+.
+.
+
+game ended
+State 61, Last Action: Player 1 (x) moved, Action (7, 7)
+x x x x x x x x 
+x x o o o o o x 
+x o x o x x o x 
+o o o x o x o x 
+o o o x x o x x 
+x o x o x x x x 
+x x o x o x x x 
+x x x x x x x x 
+Result - Player 1: 43, Player 2: 21, Total: 64
+
+______________________________________________________________________
+py Reversi.py H
+______________________________________________________________________
+game started
+
+.
+.
+.
+
+game ended
+State 60, Last Action: Player 2 (o) moved, Action (0, 0)
+o o o o o o o o 
+o o o x o o o o 
+o o x o o o o o 
+o o o o o o x o 
+x x x x x x x o 
+x x x o x x o o 
+x o o x o x x o 
+x x x x x x x x 
+Result - Player 1: 27, Player 2: 37, Total: 64
+
+______________________________________________________________________
+py Reversi.py H --ahead 2
+______________________________________________________________________
+game started
+
+.
+.
+.
+
+game ended
+State 64, Last Action: Player 2 (o) moved, Action (4, 7)
+o o o o o o o o 
+o o o o o o o o 
+o o o o o o o o 
+o x o o x o o o 
+o o o o o o o o 
+o x o x o x x x 
+o o o o x x x x 
+x x x x x x o x 
+Result - Player 1: 18, Player 2: 46, Total: 64
+
+______________________________________________________________________
+My addition: minimax (x) vs uninformed (o) (Reversy.py)
+______________________________________________________________________
+
+Unrecognized cli arguments format
+Running minimax vs uninformed
+game started
+
+.
+.
+.
+
+game ended
+State 63, Last Action: Player 1 (x) passed
+x x x x x x x x 
+- x x x x x x x 
+x x x x x x x x 
+- x x x x x x x 
+- x x x x x x x 
+x x x x x x x x 
+x x x x x x x o 
+- - - x x x x x 
+Result - Player 1: 57, Player 2: 1, Total: 58
+
+______________________________________________________________________
+My addition 2: minimax (o) vs uninformed (x) (Reversy.py)
+______________________________________________________________________
+
+Unrecognized cli arguments format
+Running minimax vs uninformed
+game started
+
+.
+.
+.
+
+game ended
+State 60, Last Action: Player 2 (o) moved, Action (7, 0)
+o o x x x x x x 
+o o o o o o x o 
+o x o x o x o o 
+o x o o x o o o 
+o x o x o o o o 
+o x o o o o o o 
+o o x x x x o o 
+o o o o o o o o 
+Result - Player 1: 19, Player 2: 45, Total: 64
+
+______________________________________________________________________
+Seems to work!
+______________________________________________________________________

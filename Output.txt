@@ -1,0 +1,19 @@
+Unrecognized cli arguments format
+Running minimax vs uninformed
+game started
+
+.
+.
+.
+
+game ended
+State 60, Last Action: Player 2 (o) moved, Action (7, 0)
+o o x x x x x x 
+o o o o o o x o 
+o x o x o x o o 
+o x o o x o o o 
+o x o x o o o o 
+o x o o o o o o 
+o o x x x x o o 
+o o o o o o o o 
+Result - Player 1: 19, Player 2: 45, Total: 64
